@@ -24,6 +24,33 @@ The project directory is empty apart from the committed spec and `.gitignore`. T
 - **`secrets.env` is never committed.** It is already in `.gitignore`.
 - Upstream base URL used throughout: `https://raw.githubusercontent.com/brevdev/workshop-build-an-agent/main`
 
+## Model Selection
+
+**Execute tasks on Sonnet 5 (`model: sonnet`); orchestrate and review between tasks on Opus 5.**
+
+Every step here is prescriptive — download this URL to that path, write this exact
+test file, run this command, expect this output. The design judgment was spent writing
+the spec, so execution needs precision rather than invention, and Sonnet 5 delivers
+that faster and cheaper than Opus. The plan being this specific is what makes the
+cheaper executor safe.
+
+Escalate the task to Opus 5 if any of these three gates trips, rather than reasoning
+around it:
+
+| Gate | Location | Stop condition |
+|---|---|---|
+| Upstream diff | Task 3, Step 6 | Any hunk beyond the single `loader_kwargs` line |
+| Model availability | Task 3, Step 7 | Rerank (or any) model ID reports `False` |
+| Citation assertion | Task 3, Step 2 | `[KB]` missing after one clean re-run |
+
+Each of these is a spec-level question wearing an implementation-level disguise; the
+correct response is to report, not to substitute a model, loosen an assertion, or
+accept an unexplained diff.
+
+Do not use Haiku 4.5 for these tasks. The work involves multi-file edits, PowerShell
+versus bash shell differences, and byte-exact fidelity checks — more precision than
+its cost advantage justifies across five tasks.
+
 ## File Structure
 
 | File | Responsibility |
