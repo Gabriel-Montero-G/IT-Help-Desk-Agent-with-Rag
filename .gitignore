@@ -1,0 +1,13 @@
+# Secrets — never commit
+secrets.env
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# LangGraph local server state
+.langgraph_api/
