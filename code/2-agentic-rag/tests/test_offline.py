@@ -114,3 +114,15 @@ def test_corpus_chunks_within_configured_size():
     assert len(chunks) >= len(EXPECTED_DOCS)
     oversized = [c for c in chunks if len(c.page_content) > 800]
     assert not oversized, f"{len(oversized)} chunks exceed chunk_size=800"
+
+
+def test_langgraph_config_paths_resolve():
+    import json
+
+    config = json.loads((MODULE_DIR / "langgraph.json").read_text(encoding="utf-8"))
+    assert config["graphs"] == {"rag_agent": "./rag_agent.py:AGENT"}
+
+    graph_file, _, attribute = config["graphs"]["rag_agent"].partition(":")
+    assert (MODULE_DIR / graph_file).resolve().is_file()
+    assert attribute == "AGENT"
+    assert (MODULE_DIR / config["env"]).resolve() == (ROOT / "secrets.env")

@@ -15,3 +15,6 @@ streamlit~=1.49.1
 tavily-python~=0.7.19
 uvicorn
 pytest
+# Required by DirectoryLoader(show_progress=True) in rag_agent.py. Upstream got it
+# transitively via jupyterlab/ragas; this trimmed file has to name it explicitly.
+tqdm
