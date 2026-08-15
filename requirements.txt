@@ -1,0 +1,17 @@
+langchain>1,<2
+langchain-classic>=1.0.0
+langchain-community
+langchain-nvidia-ai-endpoints>1,<2
+langchain_mcp_adapters~=0.2.1
+# Upper bound required: langchain_mcp_adapters declares an unbounded `mcp>=1.9.2`,
+# but mcp 2.0.0 removed `RequestContext` from mcp.shared.context, breaking the
+# adapter's import. No adapter release supports mcp 2.x -- the latest (0.3.2)
+# pins mcp<2.0.0 itself. mcp_server.py also targets the 1.x server API.
+mcp<2
+langgraph>1,<2
+langgraph-cli[inmem]
+faiss-cpu~=1.12.0
+streamlit~=1.49.1
+tavily-python~=0.7.19
+uvicorn
+pytest
