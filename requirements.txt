@@ -18,3 +18,11 @@ pytest
 # Required by DirectoryLoader(show_progress=True) in rag_agent.py. Upstream got it
 # transitively via jupyterlab/ragas; this trimmed file has to name it explicitly.
 tqdm
+
+# Module 3 (agent evaluation)
+ragas~=0.2.0
+# Required by ragas's Dataset.from_dict() call in evaluate_rag_agent.py
+datasets
+# Already resolved transitively via langchain-core, pinned explicitly here because
+# module 3 relies on it directly for LangSmith tracing, not just incidentally.
+langsmith

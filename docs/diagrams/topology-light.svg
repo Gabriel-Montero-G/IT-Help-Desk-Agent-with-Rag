@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 912 240" width="912" height="240" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" role="img" aria-label="Runtime topology: browser to Streamlit on 8501, Streamlit to langgraph dev on 2024, which loads secrets.env before importing the agent.">
+  <title>Runtime topology: browser to Streamlit on 8501, Streamlit to langgraph dev on 2024, which loads secrets.env before importing the agent.</title>
+  <rect width="912" height="240" fill="#FAFAF8"/>
+  <rect x="0.5" y="0.5" width="911" height="239" fill="none" stroke="#C9CCC2" stroke-width="1"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#161A16"/></marker><marker id="acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4F7C1B"/></marker><marker id="edg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A8492A"/></marker></defs>
+  <g transform="translate(16,-28)">
+  <rect x="14" y="66" width="150" height="68" rx="3" fill="#F0F1EC" stroke="#161A16" stroke-width="1.25"/>
+  <text x="89" y="96" font-size="11" fill="#161A16" text-anchor="middle" font-weight="600">browser</text>
+  <text x="89" y="114" font-size="10" fill="#7C8279" text-anchor="middle">localhost:8501</text>
+  <line x1="168" y1="100" x2="208" y2="100" stroke="#161A16" stroke-width="1.25" fill="none" marker-end="url(#a)"/>
+  <rect x="212" y="66" width="218" height="68" rx="3" fill="#F0F1EC" stroke="#161A16" stroke-width="1.25"/>
+  <text x="321" y="96" font-size="11" fill="#161A16" text-anchor="middle" font-weight="600">simple_client.py</text>
+  <text x="321" y="114" font-size="10" fill="#7C8279" text-anchor="middle">streamlit · no keys</text>
+  <line x1="434" y1="100" x2="470" y2="100" stroke="#161A16" stroke-width="1.25" fill="none" marker-end="url(#a)"/>
+  <text x="452" y="88" font-size="9.5" fill="#7C8279" text-anchor="middle" letter-spacing=".9">HTTP</text>
+  <text x="452" y="146" font-size="11" fill="#4A5049" text-anchor="middle">langgraph_sdk</text>
+  <rect x="474" y="66" width="218" height="68" rx="3" fill="#F0F1EC" stroke="#161A16" stroke-width="1.25"/>
+  <text x="583" y="96" font-size="11" fill="#161A16" text-anchor="middle" font-weight="600">langgraph dev</text>
+  <text x="583" y="114" font-size="10" fill="#7C8279" text-anchor="middle">127.0.0.1:2024</text>
+  <line x1="696" y1="100" x2="730" y2="100" stroke="#161A16" stroke-width="1.25" fill="none" marker-end="url(#a)"/>
+  <rect x="734" y="66" width="132" height="68" rx="3" fill="#F0F1EC" stroke="#4F7C1B" stroke-width="1.25"/>
+  <text x="800" y="96" font-size="11" fill="#4F7C1B" text-anchor="middle" font-weight="600">AGENT</text>
+  <text x="800" y="114" font-size="10" fill="#7C8279" text-anchor="middle">rag_agent.py</text>
+  <line x1="583" y1="196" x2="583" y2="140" stroke="#161A16" stroke-width="1.25" fill="none" marker-end="url(#a)"/>
+  <rect x="474" y="198" width="218" height="42" rx="3" fill="#F0F1EC" stroke="#161A16" stroke-width="1.25"/>
+  <text x="583" y="216" font-size="10" fill="#7C8279" text-anchor="middle">secrets.env</text>
+  <text x="583" y="232" font-size="9.5" fill="#7C8279" text-anchor="middle" letter-spacing=".9">NVIDIA_API_KEY · TAVILY_API_KEY</text>
+  </g>
+</svg>

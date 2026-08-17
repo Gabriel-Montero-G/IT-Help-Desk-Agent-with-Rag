@@ -11,3 +11,7 @@ venv/
 
 # LangGraph local server state
 .langgraph_api/
+
+# Module 3 evaluation run output (generated, timestamped — not source)
+data/evaluation/rag_agent_results.csv
+data/evaluation/rag_agent_summary.json

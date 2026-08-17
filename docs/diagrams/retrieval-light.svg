@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 912 294" width="912" height="294" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" role="img" aria-label="Two-stage retrieval: 12 documents are split, embedded and indexed once at import; every query pulls k=6 candidates from FAISS and reranks them before the LLM.">
+  <title>Two-stage retrieval: 12 documents are split, embedded and indexed once at import; every query pulls k=6 candidates from FAISS and reranks them before the LLM.</title>
+  <rect width="912" height="294" fill="#FAFAF8"/>
+  <rect x="0.5" y="0.5" width="911" height="293" fill="none" stroke="#C9CCC2" stroke-width="1"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#161A16"/></marker><marker id="acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4F7C1B"/></marker><marker id="edg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A8492A"/></marker></defs>
+  <g transform="translate(16,-28)">
+  <rect x="14" y="80" width="116" height="140" rx="3" fill="#F0F1EC" stroke="#161A16" stroke-width="1.25"/>
+  <text x="72" y="144" font-size="11" fill="#161A16" text-anchor="middle" font-weight="600">12 documents</text>
+  <text x="72" y="162" font-size="10" fill="#7C8279" text-anchor="middle">markdown</text>
+  <line x1="134" y1="150" x2="164" y2="150" stroke="#161A16" stroke-width="1.25" fill="none" marker-end="url(#a)"/>
+  <text x="149" y="138" font-size="9.5" fill="#7C8279" text-anchor="middle" letter-spacing=".9">SPLIT</text>
+  <rect x="168" y="62" width="110" height="176" rx="3" fill="#F0F1EC" stroke="#161A16" stroke-width="1.25"/>
+  <text x="223" y="144" font-size="11" fill="#161A16" text-anchor="middle" font-weight="600">chunks</text>
+  <text x="223" y="162" font-size="10" fill="#7C8279" text-anchor="middle">800 / 120</text>
+  <line x1="282" y1="150" x2="312" y2="150" stroke="#4F7C1B" stroke-width="1.25" fill="none" marker-end="url(#acc)"/>
+  <text x="297" y="138" font-size="9.5" fill="#4F7C1B" text-anchor="middle" letter-spacing=".9">EMBED</text>
+  <rect x="316" y="62" width="110" height="176" rx="3" fill="#F0F1EC" stroke="#161A16" stroke-width="1.25"/>
+  <text x="371" y="144" font-size="11" fill="#161A16" text-anchor="middle" font-weight="600">FAISS</text>
+  <text x="371" y="162" font-size="10" fill="#7C8279" text-anchor="middle">in memory</text>
+  <line x1="430" y1="150" x2="462" y2="150" stroke="#161A16" stroke-width="1.25" fill="none" marker-end="url(#a)"/>
+  <text x="446" y="138" font-size="9.5" fill="#7C8279" text-anchor="middle" letter-spacing=".9">SIM.</text>
+  <rect x="466" y="114" width="90" height="72" rx="3" fill="#F0F1EC" stroke="#161A16" stroke-width="1.25"/>
+  <text x="511" y="146" font-size="11" fill="#161A16" text-anchor="middle" font-weight="600">k = 6</text>
+  <text x="511" y="164" font-size="10" fill="#7C8279" text-anchor="middle">candidates</text>
+  <line x1="560" y1="150" x2="592" y2="150" stroke="#4F7C1B" stroke-width="1.25" fill="none" marker-end="url(#acc)"/>
+  <rect x="596" y="124" width="110" height="52" rx="3" fill="#F0F1EC" stroke="#4F7C1B" stroke-width="1.25"/>
+  <text x="651" y="146" font-size="10" fill="#4F7C1B" text-anchor="middle">NVIDIARerank</text>
+  <text x="651" y="163" font-size="10" fill="#7C8279" text-anchor="middle">reorders</text>
+  <line x1="710" y1="150" x2="742" y2="150" stroke="#161A16" stroke-width="1.25" fill="none" marker-end="url(#a)"/>
+  <rect x="746" y="124" width="120" height="52" rx="3" fill="#F0F1EC" stroke="#161A16" stroke-width="1.25"/>
+  <text x="806" y="146" font-size="11" fill="#161A16" text-anchor="middle" font-weight="600">context</text>
+  <text x="806" y="163" font-size="10" fill="#7C8279" text-anchor="middle">to the LLM</text>
+  <path d="M14,262 L14,272 L426,272 L426,262" stroke="#C9CCC2" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+  <text x="220" y="292" font-size="9.5" fill="#7C8279" text-anchor="middle" letter-spacing=".9">ONCE, AT MODULE IMPORT</text>
+  <path d="M466,262 L466,272 L866,272 L866,262" stroke="#C9CCC2" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+  <text x="666" y="292" font-size="9.5" fill="#7C8279" text-anchor="middle" letter-spacing=".9">ON EVERY QUERY</text>
+  </g>
+</svg>
