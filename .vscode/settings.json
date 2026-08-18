@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./code/2-agentic-rag"
+    ]
+}
